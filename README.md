@@ -4,6 +4,8 @@ A deep learning web app that predicts whether an uploaded image is a dog or a ca
 
 The model is a Convolutional Neural Network (CNN) trained with TensorFlow/Keras on 100x100 RGB images. The app is built with Streamlit: upload a JPG or PNG, and it shows the prediction along with the confidence score.
 
+🔗 **Live demo:** [Open the app](https://dog-cat-cnn-app-app-2r8iefdbfhtlzxciapg6ma.streamlit.app/)
+
 ## Features
 - Upload a JPG, JPEG or PNG image
 - Automatic resizing and normalization (100x100, pixel values / 255)
